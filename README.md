@@ -46,7 +46,7 @@ Panelin sol kenar çubuğuna yapıştır (girmezsen DEMO\_KEY kullanılır).
 
 
 
-## Neler öğrendim
+## Neler ogrendim
 
 - REST API'den JSON veri çekmek ve iç içe yapıyı pandas tablosuna çevirmek
 
