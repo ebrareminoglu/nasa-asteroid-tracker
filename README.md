@@ -1,4 +1,4 @@
-\# NASA Asteroit Takipçisi
+# NASA Asteroit Takipçisi
 
 
 
@@ -8,35 +8,35 @@ analiz eden ve tarayıcıda interaktif bir panelde gösteren Python projesi.
 
 
 
-!\[Panel ekran görüntüsü](ekran.png)
+![Panel ekran görüntüsü](ekran.png)
 
 
 
-\## Özellikler
+## Özellikler
 
-\- Son 1-4 haftanın asteroit verisini NASA API'sinden çeker
+- Son 1-4 haftanın asteroit verisini NASA API'sinden çeker
 
-\- Günlük asteroit sayısı ve Dünya'ya en yakın 10 asteroit grafikleri
+- Günlük asteroit sayısı ve Dünya'ya en yakın 10 asteroit grafikleri
 
-\- "Potansiyel tehlikeli" asteroitleri filtreleme
+- "Potansiyel tehlikeli" asteroitleri filtreleme
 
-\- Özet kutuları: toplam sayı, en yakın mesafe, ortalama hız
+- Özet kutuları: toplam sayı, en yakın mesafe, ortalama hız
 
 
 
-\## Kullanılan teknolojiler
+## Kullanılan teknolojiler
 
 Python, requests, pandas, matplotlib, Streamlit
 
 
 
-\## Kurulum
+## Kurulum
 
-1\. Projeyi indir
+1. Projeyi indir
 
-2\. `pip install -r requirements.txt`
+2. `pip install -r requirements.txt`
 
-3\. `streamlit run app.py`
+3. `streamlit run app.py`
 
 
 
@@ -46,13 +46,13 @@ Panelin sol kenar çubuğuna yapıştır (girmezsen DEMO\_KEY kullanılır).
 
 
 
-\## Neler öğrendim
+## Neler öğrendim
 
-\- REST API'den JSON veri çekmek ve iç içe yapıyı pandas tablosuna çevirmek
+- REST API'den JSON veri çekmek ve iç içe yapıyı pandas tablosuna çevirmek
 
-\- Veri temizleme, analiz ve görselleştirme
+- Veri temizleme, analiz ve görselleştirme
 
-\- Streamlit ile interaktif panel yapmak
+- Streamlit ile interaktif panel yapmak
 
-\- API anahtarlarını kodda saklamamak
+- API anahtarlarını kodda saklamamak
 
